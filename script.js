@@ -4,6 +4,8 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initPreloader();
+  initHeroSlideshow();
   initHeroSwitcher();
   initProjects();
   initCalculator();
@@ -12,7 +14,77 @@ document.addEventListener('DOMContentLoaded', () => {
   initArchitectureForm();
   initNavbarScroll();
   initFaqAccordion();
+  initTestimonialsCarousel();
+  initScrollToTop();
 });
+
+/* ==========================================================================
+   0. LUXURY CURTAIN PRELOADER (INSPIRED BY IMPERIALCS.INFO)
+   ========================================================================== */
+function initPreloader() {
+  const preloader = document.getElementById('luxuryPreloader');
+  if (!preloader) return;
+
+  let dismissed = false;
+  const dismiss = () => {
+    if (dismissed) return;
+    dismissed = true;
+    preloader.classList.add('is-done');
+    setTimeout(() => {
+      preloader.style.display = 'none';
+    }, 900);
+  };
+
+  // Smooth minimum reveal (~1.15s) so the logo + yellow progress bar finish gracefully
+  const minTimer = setTimeout(dismiss, 1180);
+
+  window.addEventListener('load', () => {
+    // Allow at least the short bar animation before lifting the curtain
+    setTimeout(() => {
+      clearTimeout(minTimer);
+      dismiss();
+    }, 280);
+  });
+
+  // Hard failsafe so preloader can never block the page
+  setTimeout(dismiss, 2400);
+}
+
+/* ==========================================================================
+   0B. HERO KEN BURNS ARCHITECTURAL SLIDESHOW
+   ========================================================================== */
+function initHeroSlideshow() {
+  const slides = document.querySelectorAll('.hero-slide-layer');
+  const dots = document.querySelectorAll('.hero-slide-dot');
+  if (!slides.length) return;
+
+  let idx = 0;
+  let timer = null;
+
+  function goTo(n) {
+    slides[idx].classList.remove('active');
+    if (dots[idx]) dots[idx].classList.remove('active');
+    idx = (n + slides.length) % slides.length;
+    // Force reflow to restart smooth Ken Burns zoom
+    void slides[idx].offsetWidth;
+    slides[idx].classList.add('active');
+    if (dots[idx]) dots[idx].classList.add('active');
+  }
+
+  function startAuto() {
+    clearInterval(timer);
+    timer = setInterval(() => goTo(idx + 1), 6500);
+  }
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => {
+      goTo(i);
+      startAuto();
+    });
+  });
+
+  startAuto();
+}
 
 /* ==========================================================================
    1. HERO SHOWCASE SWITCHER
@@ -359,6 +431,8 @@ function initCalculator() {
   const timelineDisplay = document.getElementById('calcTimelineDisplay');
   const calcCta = document.getElementById('calcCtaBtn');
 
+  if (!priceDisplay || !timelineDisplay) return;
+
   let selectedType = 'extension';
   let selectedSize = 'medium';
   let selectedFinish = 'premium';
@@ -618,5 +692,111 @@ function initFaqAccordion() {
         item.classList.add('open');
       }
     });
+  });
+}
+
+/* ==========================================================================
+   8. TESTIMONIALS CAROUSEL (BUILTON SPEECH BUBBLE CONTROLS)
+   ========================================================================== */
+function initTestimonialsCarousel() {
+  const container = document.getElementById('testiCardsGrid');
+  const prevBtn = document.getElementById('testiPrevBtn');
+  const nextBtn = document.getElementById('testiNextBtn');
+  if (!container || !prevBtn || !nextBtn) return;
+
+  const reviews = [
+    {
+      stars: '★★★★★',
+      quote: 'Angel Construction transformed our home with a grand open-plan marble kitchen extension and sliding doors. The finish is hotel-standard, and the team kept the site spotless every single day.',
+      name: 'Kiran & Preeti S.',
+      location: 'Hollingworth Road, Orpington BR5',
+      initial: 'K'
+    },
+    {
+      stars: '★★★★★',
+      quote: 'They handled our detached new build home from the ground up — foundations, facing brickwork, slate roof, heat pump, and bespoke anthracite kitchen. Delivered on time and to exact budget.',
+      name: 'David & Sarah M.',
+      location: 'Detached New Build, Bexley',
+      initial: 'D'
+    },
+    {
+      stars: '★★★★★',
+      quote: 'Our wraparound rear extension and dormer loft conversion were completed together. Having one dedicated main contractor managing structural steel through final handover made it completely stress-free.',
+      name: 'James & Claire H.',
+      location: 'Bromley, Greater London',
+      initial: 'J'
+    },
+    {
+      stars: '★★★★★',
+      quote: 'Clear itemized fixed-price contract, weekly WhatsApp video updates, and meticulous Building Control coordination. We would not hesitate to recommend Angel Construction to any homeowner in Kent.',
+      name: 'Rajesh & Anita P.',
+      location: 'Chislehurst, Kent BR7',
+      initial: 'R'
+    }
+  ];
+
+  let startIdx = 0;
+
+  function renderPair() {
+    const first = reviews[startIdx % reviews.length];
+    const second = reviews[(startIdx + 1) % reviews.length];
+    const pair = [first, second];
+
+    container.innerHTML = pair.map(r => `
+      <div class="testi-bubble-wrap">
+        <div class="testi-bubble">
+          <div class="testi-quote-mark">”</div>
+          <div class="testi-stars">${r.stars}</div>
+          <p>"${escapeHtml(r.quote)}"</p>
+        </div>
+        <div class="testi-author">
+          <div class="testi-avatar">${escapeHtml(r.initial)}</div>
+          <div>
+            <strong>${escapeHtml(r.name)}</strong>
+            <span>${escapeHtml(r.location)}</span>
+          </div>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  prevBtn.addEventListener('click', () => {
+    startIdx = (startIdx - 1 + reviews.length) % reviews.length;
+    renderPair();
+  });
+
+  nextBtn.addEventListener('click', () => {
+    startIdx = (startIdx + 1) % reviews.length;
+    renderPair();
+  });
+
+  renderPair();
+}
+
+/* ==========================================================================
+   9. SCROLL TO TOP BUTTON
+   ========================================================================== */
+function initScrollToTop() {
+  let btn = document.getElementById('scrollToTopBtn');
+  if (!btn) {
+    btn = document.createElement('button');
+    btn.id = 'scrollToTopBtn';
+    btn.className = 'scroll-to-top-btn';
+    btn.type = 'button';
+    btn.setAttribute('aria-label', 'Scroll back to top');
+    btn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"></polyline></svg>';
+    document.body.appendChild(btn);
+  }
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 360) {
+      btn.classList.add('visible');
+    } else {
+      btn.classList.remove('visible');
+    }
+  });
+
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 }
