@@ -530,38 +530,48 @@ function initCalculator() {
    6. CONTACT FORM & SIMULATION
    ========================================================================== */
 function initContactForm() {
-  const form = document.getElementById('consultationForm');
-  const alertBox = document.getElementById('formAlert');
+  const forms = [
+    document.getElementById('consultationForm'),
+    document.getElementById('contactForm')
+  ].filter(Boolean);
 
-  if (!form) return;
+  if (!forms.length) return;
 
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const btn = form.querySelector('.btn-form-submit');
-    const originalText = btn.innerHTML;
+  forms.forEach(form => {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const alertBox = form.querySelector('#formAlert') || document.getElementById('formAlert');
+      const btn = form.querySelector('.btn-form-submit, .btn-submit-quote, button[type="submit"]');
+      if (!btn) return;
+      const originalText = btn.innerHTML;
 
-    btn.disabled = true;
-    btn.innerHTML = `Sending Your Details...`;
+      btn.disabled = true;
+      btn.innerHTML = `Sending Your Details...`;
 
-    setTimeout(() => {
-      btn.disabled = false;
-      btn.innerHTML = `Inquiry Sent Successfully!`;
-      btn.style.background = '#2ec4b6';
-
-      if (alertBox) {
-        alertBox.style.display = 'block';
-        alertBox.innerHTML = `
-          <strong>Thank you!</strong> Your project inquiry has been received. Our senior project surveyor will contact you within 24 hours to arrange your free site survey.
-          <br><br>
-          For urgent requests, please contact our director directly at <a href="tel:+447931931035" style="color:var(--accent-gold);font-weight:700;">+44 7931 931035</a>.
-        `;
-      }
-      form.reset();
       setTimeout(() => {
-        btn.innerHTML = originalText;
-        btn.style.background = '';
-      }, 5000);
-    }, 1200);
+        btn.disabled = false;
+        btn.innerHTML = `Inquiry Sent Successfully!`;
+        btn.style.background = '#10b981';
+        btn.style.borderColor = '#10b981';
+        btn.style.color = '#ffffff';
+
+        if (alertBox) {
+          alertBox.style.display = 'block';
+          alertBox.innerHTML = `
+            <strong>Thank you!</strong> Your project inquiry has been received. Our senior project surveyor will contact you within 24 hours to arrange your free site survey.
+            <br><br>
+            For urgent requests, please call our director directly on <a href="tel:+447931931035" style="color:#000000;font-weight:800;text-decoration:underline;">+44 7931 931035</a>.
+          `;
+        }
+        form.reset();
+        setTimeout(() => {
+          btn.innerHTML = originalText;
+          btn.style.background = '';
+          btn.style.borderColor = '';
+          btn.style.color = '';
+        }, 5000);
+      }, 900);
+    });
   });
 }
 

@@ -4324,3 +4324,394 @@ button, input, select, textarea {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   INNER PAGE COMPLETE STYLES (SERVICES, CONTACT, ABOUT, PROJECTS MODAL)
+   Ensures every legacy class renders crisply in #FFEE02 / #000 / #FFF system
+   ========================================================================== */
+
+/* About Page Extras */
+.about-story-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-floating-callout {
+  position: relative;
+  background: var(--black);
+  color: var(--white);
+  border-left: 5px solid var(--yellow);
+  padding: 1.5rem 1.75rem;
+  margin-top: -2.25rem;
+  margin-left: 1.5rem;
+  margin-right: 1.5rem;
+  box-shadow: var(--shadow-lg);
+  z-index: 2;
+}
+
+.about-floating-callout h5 {
+  color: var(--yellow);
+  font-size: 0.88rem;
+  margin-bottom: 0.35rem;
+}
+
+.about-floating-callout p {
+  color: #e5e7eb;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.associate-arch-box {
+  margin-top: 4.5rem;
+}
+
+.associate-arch-head {
+  max-width: 820px;
+}
+
+.associate-arch-head .section-subtitle {
+  color: var(--white);
+}
+
+.associate-arch-head h3 {
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  color: var(--white);
+  margin-bottom: 0.85rem;
+}
+
+.associate-arch-head p {
+  color: #d1d5db;
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+.associate-pillars-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.associate-pillar-item {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-top: 3px solid var(--yellow);
+  padding: 1.75rem;
+}
+
+.pillar-badge {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: var(--yellow);
+  color: var(--black);
+  padding: 0.28rem 0.65rem;
+  margin-bottom: 0.85rem;
+}
+
+.associate-pillar-item h4 {
+  color: var(--white);
+  font-size: 1.05rem;
+  margin-bottom: 0.55rem;
+}
+
+.associate-pillar-item p {
+  color: #cccccc;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.values-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.value-icon {
+  width: 52px;
+  height: 52px;
+  background: var(--yellow);
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+
+/* Services Page Detailed List */
+.services-detailed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.service-tag {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--black);
+  background: var(--yellow);
+  padding: 0.35rem 0.8rem;
+  margin-bottom: 0.95rem;
+  transform: skewX(-10deg);
+}
+
+.service-detail-item h3 {
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  color: var(--black);
+  margin-bottom: 0.8rem;
+}
+
+.service-detail-item p {
+  font-size: 0.95rem;
+  color: var(--text-body);
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+
+.service-specs-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.62rem;
+  margin: 0 0 1.65rem;
+}
+
+.service-specs-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+  color: var(--black);
+  line-height: 1.5;
+}
+
+.service-specs-list li svg {
+  color: var(--black);
+  background: var(--yellow);
+  padding: 2px;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.service-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.service-detail-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.faq-section {
+  max-width: 920px;
+  margin: 0 auto;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--yellow);
+  padding: 1rem 2.25rem 1.75rem;
+  box-shadow: var(--shadow-md);
+}
+
+/* Contact Page Channels & Styled Form */
+.contact-channels-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-card-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.15rem;
+  background: var(--gray-tile);
+  border: 1px solid var(--border);
+  padding: 1.35rem 1.45rem;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.contact-card-item:hover {
+  border-color: var(--black);
+  transform: translateX(4px);
+}
+
+.contact-card-content h5 {
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 0.25rem;
+}
+
+.contact-link-main {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 0.2rem;
+}
+
+.contact-link-main:hover {
+  text-decoration: underline;
+}
+
+.contact-card-content p {
+  font-size: 0.84rem;
+  color: var(--text-body);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.contact-form-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 5px solid var(--yellow);
+  padding: 2.65rem;
+  box-shadow: var(--shadow-md);
+}
+
+.form-title {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  color: var(--black);
+  margin-bottom: 0.45rem;
+}
+
+.form-subtitle {
+  font-size: 0.92rem;
+  color: var(--text-body);
+  line-height: 1.6;
+  margin-bottom: 1.75rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem 1.15rem;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.contact-form-card input,
+.contact-form-card select,
+.contact-form-card textarea {
+  width: 100%;
+  background: var(--gray-tile);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-none);
+  padding: 0.88rem 1rem;
+  color: var(--black);
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form-card input:focus,
+.contact-form-card select:focus,
+.contact-form-card textarea:focus {
+  outline: none;
+  background: var(--white);
+  border-color: var(--black);
+  box-shadow: inset 3px 0 0 var(--yellow);
+}
+
+.contact-form-card input::placeholder,
+.contact-form-card textarea::placeholder {
+  color: #888888;
+}
+
+.btn-submit-quote {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 0.5rem;
+  padding: 1.1rem 1.75rem;
+  background: var(--yellow);
+  color: var(--black);
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 2px solid var(--yellow);
+  border-radius: var(--radius-none);
+  cursor: pointer;
+  transition: all 0.28s ease;
+}
+
+.btn-submit-quote:hover {
+  background: var(--black);
+  border-color: var(--black);
+  color: var(--yellow);
+}
+
+/* Modal Extras */
+.modal-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.btn-modal-inquire {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  width: 100%;
+  padding: 0.95rem 1.4rem;
+  background: var(--yellow);
+  color: var(--black) !important;
+  font-family: var(--font-heading);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border: 2px solid var(--yellow);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-modal-inquire:hover {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--black) !important;
+}
+
+@media (max-width: 992px) {
+  .associate-pillars-grid,
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .associate-pillars-grid,
+  .values-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-form-card,
+  .faq-section {
+    padding: 1.5rem 1.25rem;
+  }
+  .about-floating-callout {
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 1rem;
+  }
+}
