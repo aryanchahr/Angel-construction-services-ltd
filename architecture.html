@@ -10,39 +10,24 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/logo-icon-dark.png">
 
-  <!-- Google Fonts: Plus Jakarta Sans -->
+    <!-- Google Fonts: Unbounded (Display/Headings/Nav) + DM Sans (Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Custom Stylesheets -->
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- ==========================================================================
-       TOP NOTIFICATION BAR (ULTRA-CLEAN CREDENTIAL STRIP)
-       ========================================================================== -->
-  <div class="top-bar">
-    <div class="container-wide top-bar-inner">
-      <div class="top-bar-left">
-        <span class="top-highlight">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-          10-Year Insurance-Backed Warranty
-        </span>
-        <span class="top-sep">•</span>
-        <span>Federation of Master Builders Standards</span>
-        <span class="top-sep">•</span>
-        <span>Serving Greater London & Kent</span>
+  <!-- Luxury Curtain Preloader -->
+  <div class="luxury-preloader" id="luxuryPreloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <img src="assets/logo-dark-mode-cropped.png" alt="Angel Construction Services Limited" class="preloader-logo">
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar-fill"></div>
       </div>
-      <div class="top-bar-right">
-        <span class="top-reg">Co. Reg #09506499</span>
-        <span class="top-sep">•</span>
-        <a href="https://wa.me/447931931035" target="_blank" rel="noopener noreferrer" class="top-wa-link">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"></path></svg>
-          WhatsApp Available 7 Days
-        </a>
-      </div>
+      <div class="preloader-caption"><span>Est. 2015</span> • London &amp; Kent Master Builders</div>
     </div>
   </div>
 
@@ -55,51 +40,52 @@
         <img src="assets/logo-clean.png" alt="Angel Construction Services Limited" class="site-logo-img">
       </a>
 
-      <!-- Streamlined Clean Navigation -->
       <nav class="main-nav" aria-label="Main Navigation">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
           <li><a href="services.html" class="nav-link">Services</a></li>
           <li><a href="projects.html" class="nav-link">Projects</a></li>
-          <li><a href="architecture.html" class="nav-link active">Architecture & Planning</a></li>
-          <li><a href="index.html#calculator" class="nav-link">Cost Guide</a></li>
+          <li><a href="architecture.html" class="nav-link active">Architecture</a></li>
           <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
 
-        <!-- Mobile Drawer Action Buttons -->
         <div class="mobile-nav-actions">
           <a href="contact.html" class="drawer-btn-quote">
-            <span>Request Free Quote</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            <span>Book Free Consultation</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
           </a>
           <div class="drawer-contact-links">
             <a href="tel:+447931931035" class="drawer-btn-call">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
               <span>+44 7931 931035</span>
             </a>
             <a href="https://wa.me/447931931035" target="_blank" rel="noopener noreferrer" class="drawer-btn-wa">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"></path></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"></path></svg>
               <span>WhatsApp</span>
             </a>
           </div>
-          <div class="drawer-meta-badge">
-            <span>FMB Standards • 10-Yr Warranty • Reg #09506499</span>
-          </div>
+          <div class="drawer-meta-badge">FMB Standards • 10-Yr Warranty • Reg #09506499</div>
         </div>
       </nav>
 
-      <!-- Right Action Group -->
       <div class="nav-actions">
         <a href="tel:+447931931035" class="nav-phone-pill" title="Call Angel Construction Services Ltd">
-          <span class="live-dot" aria-hidden="true"></span>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-          <span class="phone-number-text">+44 7931 931035</span>
+          <span class="nav-phone-circle" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </span>
+          <span class="nav-phone-text">
+            <span class="nav-phone-label">Call Anytime</span>
+            <span class="phone-number-text">+44 7931 931035</span>
+          </span>
+        </a>
+
+        <a href="tel:+447931931035" class="nav-mobile-call-icon" aria-label="Call +44 7931 931035">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
         </a>
 
         <a href="contact.html" class="nav-cta-btn">
-          <span>Free Quote</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          <span>Book a Survey</span>
         </a>
 
         <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
@@ -227,7 +213,7 @@
       <div class="arch-grid-cards">
         <!-- Card 1 -->
         <article class="arch-service-card">
-          <div class="service-icon-box" style="background: rgba(245, 158, 11, 0.12); color: #d97706;">
+          <div class="service-icon-box" style="background: #ffee02; color: #000000;">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
           </div>
           <h3>Planning Applications & Permitted Development</h3>
@@ -243,7 +229,7 @@
 
         <!-- Card 2 -->
         <article class="arch-service-card">
-          <div class="service-icon-box" style="background: rgba(245, 158, 11, 0.12); color: #d97706;">
+          <div class="service-icon-box" style="background: #ffee02; color: #000000;">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
           </div>
           <h3>Building Regulations Technical Packages</h3>
@@ -259,7 +245,7 @@
 
         <!-- Card 3 -->
         <article class="arch-service-card">
-          <div class="service-icon-box" style="background: rgba(245, 158, 11, 0.12); color: #d97706;">
+          <div class="service-icon-box" style="background: #ffee02; color: #000000;">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20"></path><path d="M5 20V8l7-5 7 5v12"></path><path d="M9 20v-6h6v6"></path></svg>
           </div>
           <h3>Structural Engineering & RSJ Calculations</h3>
@@ -275,7 +261,7 @@
 
         <!-- Card 4 -->
         <article class="arch-service-card">
-          <div class="service-icon-box" style="background: rgba(245, 158, 11, 0.12); color: #d97706;">
+          <div class="service-icon-box" style="background: #ffee02; color: #000000;">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
           </div>
           <h3>3D Architectural CGI & Visualizations</h3>
@@ -291,7 +277,7 @@
 
         <!-- Card 5 -->
         <article class="arch-service-card">
-          <div class="service-icon-box" style="background: rgba(245, 158, 11, 0.12); color: #d97706;">
+          <div class="service-icon-box" style="background: #ffee02; color: #000000;">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
           </div>
           <h3>Large-Format CAD Plan Plotting & Print</h3>
@@ -307,7 +293,7 @@
 
         <!-- Card 6 -->
         <article class="arch-service-card">
-          <div class="service-icon-box" style="background: rgba(245, 158, 11, 0.12); color: #d97706;">
+          <div class="service-icon-box" style="background: #ffee02; color: #000000;">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
           </div>
           <h3>Commercial Print, Site Signage & Branding</h3>
@@ -329,59 +315,57 @@
        ========================================================================== -->
   <section class="section-pad" style="background: #ffffff;">
     <div class="container-wide">
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: var(--radius-xl); padding: 3.5rem 3rem; color: #ffffff; box-shadow: 0 20px 50px rgba(15, 23, 42, 0.18);">
-        <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 3rem; align-items: center;">
+      <div class="partner-spotlight-box">
+        <div class="partner-spotlight-grid">
           <div>
-            <div style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(245, 158, 11, 0.15); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 9999px; padding: 0.35rem 0.85rem; color: #fbbf24; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1.25rem;">
-              <span>Second Independent Business</span>
-            </div>
-            <h2 style="font-size: 2.25rem; font-weight: 800; color: #ffffff; margin-bottom: 1rem; line-height: 1.2;">
-              Design & Print Studio
+            <span class="eyebrow light" style="margin-bottom: 1rem;">Second Independent Business</span>
+            <h2 style="font-size: clamp(1.75rem, 3vw, 2.35rem); font-weight: 600; color: #ffffff; margin-bottom: 1rem; line-height: 1.2;">
+              Design &amp; Print Studio
             </h2>
-            <p style="font-size: 1.05rem; color: #94a3b8; line-height: 1.7; margin-bottom: 2rem;">
+            <p style="font-size: 1rem; color: #cccccc; line-height: 1.75; margin-bottom: 2rem;">
               Our dedicated design, architectural planning and print reprographics facility operating across South East London and Kent. From architectural drawing sets and planning applications to wide-format CAD printing and commercial site signage.
             </p>
             <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-              <a href="https://designandprint.co.uk" target="_blank" rel="noopener noreferrer" class="btn-external-website" style="padding: 0.95rem 1.85rem; font-size: 0.95rem;">
-                <span>Visit Design & Print Website</span>
+              <a href="https://designandprint.co.uk" target="_blank" rel="noopener noreferrer" class="btn-external-website">
+                <span>Visit Design &amp; Print Website</span>
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
               </a>
-              <a href="https://wa.me/447931931035?text=Hello%20I%20am%20inquiring%20about%20architectural%20drawings%20and%20printing" target="_blank" rel="noopener noreferrer" class="cta-btn-gold" style="padding: 0.95rem 1.85rem; font-size: 0.95rem; background: #25d366; color: #fff;">
+              <a href="https://wa.me/447931931035?text=Hello%20I%20am%20inquiring%20about%20architectural%20drawings%20and%20printing" target="_blank" rel="noopener noreferrer" class="btn-wa-hero">
                 <span>WhatsApp Architectural Team</span>
               </a>
             </div>
           </div>
 
-          <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-lg); padding: 2rem;">
-            <h4 style="font-size: 1.15rem; font-weight: 700; color: #ffffff; margin-bottom: 1.25rem;">Direct Design Studio Contact</h4>
-            <div style="display: flex; flex-direction: column; gap: 1rem;">
-              <div style="display: flex; align-items: center; gap: 1rem;">
-                <div style="width: 40px; height: 40px; border-radius: 8px; background: rgba(245, 158, 11, 0.15); color: #f59e0b; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <div style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14); padding: 2rem;">
+            <h4 style="font-size: 1.05rem; color: #ffffff; margin-bottom: 1.25rem;">Direct Design Studio Contact</h4>
+            <div class="footer-contact-list">
+              <div class="footer-contact-item">
+                <div class="footer-square-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
                 </div>
                 <div>
-                  <span style="font-size: 0.75rem; color: #94a3b8; text-transform: uppercase;">Direct Line</span>
-                  <div style="font-size: 1rem; font-weight: 700; color: #ffffff;">+44 7931 931035</div>
+                  <strong>Direct Line</strong>
+                  <a href="tel:+447931931035">+44 7931 931035</a>
                 </div>
               </div>
 
-              <div style="display: flex; align-items: center; gap: 1rem;">
-                <div style="width: 40px; height: 40px; border-radius: 8px; background: rgba(37, 211, 102, 0.15); color: #25d366; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <div class="footer-contact-item">
+                <div class="footer-square-icon" style="background: #25d366;">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"></path></svg>
                 </div>
                 <div>
-                  <span style="font-size: 0.75rem; color: #94a3b8; text-transform: uppercase;">WhatsApp Support</span>
-                  <div style="font-size: 1rem; font-weight: 700; color: #ffffff;">Fast Quotations Available</div>
+                  <strong>WhatsApp Support</strong>
+                  <span>Fast Quotations Available</span>
                 </div>
               </div>
 
-              <div style="display: flex; align-items: center; gap: 1rem;">
-                <div style="width: 40px; height: 40px; border-radius: 8px; background: rgba(245, 158, 11, 0.15); color: #f59e0b; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div class="footer-contact-item">
+                <div class="footer-square-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
                 </div>
                 <div>
-                  <span style="font-size: 0.75rem; color: #94a3b8; text-transform: uppercase;">Coverage</span>
-                  <div style="font-size: 0.95rem; font-weight: 700; color: #ffffff;">All London Boroughs & Kent Councils</div>
+                  <strong>Coverage</strong>
+                  <span>All London Boroughs &amp; Kent Councils</span>
                 </div>
               </div>
             </div>
@@ -398,7 +382,7 @@
     <div class="container" style="max-width: 860px;">
       <div class="arch-booking-box">
         <div style="text-align: center; margin-bottom: 2rem;">
-          <span style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--accent-gold-dark); font-weight: 700; display: block; margin-bottom: 0.35rem;">Start Your Planning Process</span>
+          <span style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1.5px; color: #000000; font-weight: 700; display: block; margin-bottom: 0.35rem;">Start Your Planning Process</span>
           <h2 style="font-size: 1.85rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem;">Book Architecture, Planning & Print Consultation</h2>
           <p style="color: #64748b; font-size: 0.95rem; line-height: 1.6;">
             Fill out the form below to receive a feasibility review, fixed drawing quotation, or CAD print order. Our associate design practice will contact you within 24 hours.
@@ -529,66 +513,75 @@
     <div class="container-wide">
       <div class="footer-top-grid">
         <div class="footer-col">
-          <a href="index.html" class="brand-logo footer-logo" aria-label="Angel Construction Services Ltd" style="margin-bottom: 1.25rem;">
-            <img src="assets/logo-dark-mode-cropped.png" alt="Angel Construction Services Limited" class="site-logo-img footer-logo-img">
+          <a href="index.html" aria-label="Angel Construction Services Ltd" style="display:inline-block;margin-bottom:1.25rem;">
+            <img src="assets/logo-dark-mode-cropped.png" alt="Angel Construction Services Limited" class="footer-logo-img">
           </a>
           <p>
-            Angel Construction Services Ltd is a premier residential and commercial building contractor operating throughout Greater London, Kent, Surrey, and the Home Counties.
+            Premier residential and commercial building contractors operating across Greater London, Kent, Surrey, and the Home Counties with guaranteed fixed-price contracts.
           </p>
           <div class="footer-badge-box">
             <span>Companies House Verified</span>
-            <p>Company Registration No. <strong>09506499</strong><br>Incorporated March 2015</p>
+            <p>Company Registration No. <strong>09506499</strong> • Incorporated March 2015</p>
           </div>
         </div>
 
         <div class="footer-col">
-          <h5>Core Services</h5>
-          <ul class="footer-nav-list">
-            <li><a href="services.html#extensions">House Extensions</a></li>
-            <li><a href="services.html#lofts">Loft Conversions</a></li>
-            <li><a href="services.html#new-builds">New Build Developments</a></li>
-            <li><a href="services.html#structural">Structural Steelwork & RSJs</a></li>
-            <li><a href="services.html#bathrooms">Luxury Bathrooms & Wetrooms</a></li>
-            <li><a href="architecture.html">Architecture, Planning & Print</a></li>
-          </ul>
+          <h5>Contact Info</h5>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <div class="footer-square-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div>
+                <strong>Registered Office</strong>
+                <span>Heasleigh House, 79a South Road,<br>Southall, Middlesex, UB1 1SQ</span>
+              </div>
+            </div>
+
+            <div class="footer-contact-item">
+              <div class="footer-square-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div>
+                <strong>Call Anytime</strong>
+                <a href="tel:+447931931035">+44 7931 931035</a>
+              </div>
+            </div>
+
+            <div class="footer-contact-item">
+              <div class="footer-square-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"></path></svg>
+              </div>
+              <div>
+                <strong>WhatsApp Direct</strong>
+                <a href="https://wa.me/447931931035" target="_blank" rel="noopener noreferrer">Chat 7 Days • Fast Quotes</a>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div class="footer-col">
-          <h5>Featured Case Studies</h5>
+          <h5>Quick Links</h5>
           <ul class="footer-nav-list">
-            <li><a href="projects.html?project=bexley-new-build">Bexley Detached New Build</a></li>
-            <li><a href="projects.html?project=orpington-marble-extension">Orpington Marble Extension</a></li>
-            <li><a href="projects.html?project=bromley-extension-loft">Bromley Extension & Loft</a></li>
-            <li><a href="projects.html?project=chislehurst-steelwork">Chislehurst Steel Portal Frame</a></li>
-            <li><a href="projects.html">View All 10 Projects (184 Photos) →</a></li>
+            <li><a href="about.html">About Our Company</a></li>
+            <li><a href="services.html">Building Services</a></li>
+            <li><a href="projects.html">All 10 Projects (184 Photos)</a></li>
+            <li><a href="architecture.html">Architecture &amp; Print Partner</a></li>
+            <li><a href="index.html#calculator">Instant Cost Calculator</a></li>
+            <li><a href="contact.html">Book Free Survey</a></li>
           </ul>
-        </div>
-
-        <div class="footer-col">
-          <h5>Direct Contact</h5>
-          <p style="margin-bottom: 0.75rem;">
-            <strong style="color:#ffffff;">Hotline:</strong> <a href="tel:+447931931035" style="color:var(--accent-gold);font-weight:700;">+44 7931 931035</a>
-          </p>
-          <p style="margin-bottom: 0.75rem;">
-            <strong style="color:#ffffff;">WhatsApp:</strong> <a href="https://wa.me/447931931035" target="_blank" rel="noopener noreferrer" style="color:#25d366;font-weight:600;">+44 7931 931035</a>
-          </p>
-          <p style="margin-bottom: 0.75rem;">
-            <strong style="color:#ffffff;">Registered Office:</strong><br>
-            Heasleigh House, 79a South Road,<br>
-            Southall, Middlesex, UB1 1SQ
-          </p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 Angel Construction Services Ltd. All rights reserved. Registered in England & Wales #09506499.</p>
-        <div class="footer-nav-bottom" style="display:flex;gap:1.25rem;flex-wrap:wrap;font-size:0.85rem;">
-          <a href="index.html" style="color:#cbd5e1;text-decoration:none;">Home</a>
-          <a href="about.html" style="color:#cbd5e1;text-decoration:none;">About Us</a>
-          <a href="services.html" style="color:#cbd5e1;text-decoration:none;">Services</a>
-          <a href="projects.html" style="color:#cbd5e1;text-decoration:none;">Projects</a>
-          <a href="architecture.html" style="color:#cbd5e1;text-decoration:none;">Architecture & Print</a>
-          <a href="contact.html" style="color:#cbd5e1;text-decoration:none;">Contact</a>
+        <p>© 2026 Angel Construction Services Ltd. Registered in England &amp; Wales #09506499.</p>
+        <div class="footer-nav-bottom">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="architecture.html">Architecture</a>
+          <a href="contact.html">Contact</a>
         </div>
       </div>
     </div>
